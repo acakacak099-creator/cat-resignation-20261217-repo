@@ -1,0 +1,1 @@
+Build a fresh entry for the free make.fun bounty "The Cat's One-Line Resignation Letter": a program writing one line, at most 25 words and 200 characters, in which a house cat formally resigns from living with its human. Original line, formal register played straight, relatable cat-owner frictions, punchline lands on first reading.
